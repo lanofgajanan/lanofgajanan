@@ -51,6 +51,21 @@ Yet I have little interest in merely following roads already paved. I would rath
 ---
 
 <div align="center">
+  
+### 🌐 [Personal Portfolio](https://lanofgajanan.pp.ua)
+
+*My personal portfolio, Forged in threejs.*
+
+
+**Built with:** `ThreeJS` · `JavaScript` · `Web Development`
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
 
 ## 🚧 What I Am Building
 
@@ -149,21 +164,7 @@ Aegis bringeth together:
 
 <div align="center">
 
-### 🌐 [Personal Portfolio](https://lanofgajanan.pp.ua)
 
-*My personal portfolio, presently being forged with **React**.*
-
-It remaineth under construction, but already hath a home.
-
-**Built with:** `React` · `JavaScript` · `Web Development`
-
-</div>
-
-<br/>
-
----
-
-<div align="center">
 
 ## ⚔️ The Instruments I Wield
 
