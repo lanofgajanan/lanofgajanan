@@ -79,33 +79,6 @@ It bringeth forth:
 
 ---
 
-<div align="center">
-
-## 🚧 What I Am Building
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### 🎮 Ab Kya?
-
-*A story concerning trust, uncertainty, and the peril of believing thou knowest another person completely.*
-
-**Ab Kya?** is a narrative FPS set in modern India, told through an ensemble cast with no loading screens to declare whose eyes thou art seeing through.
-
-There is no convenient handrail declaring what is true.
-
-Its consequences reveal themselves only in hindsight — when the truth hath already become impossible to ignore.
-
-**Built with:** `Unity` · `C#` · `Narrative Design`
-
-</div>
-
-<br/>
-
----
 
 <div align="center">
 
@@ -216,6 +189,35 @@ Here I chronicle what I build, what breaketh, and what I learn in the mending.
 <br/>
 
 ---
+
+<div align="center">
+
+## 🚧 What I Am Building
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 🎮 Ab Kya?
+
+*A story concerning trust, uncertainty, and the peril of believing thou knowest another person completely.*
+
+**Ab Kya?** is a narrative FPS set in modern India, told through an ensemble cast with no loading screens to declare whose eyes thou art seeing through.
+
+There is no convenient handrail declaring what is true.
+
+Its consequences reveal themselves only in hindsight — when the truth hath already become impossible to ignore.
+
+**Built with:** `Unity` · `C#` · `Narrative Design`
+
+</div>
+
+<br/>
+
+---
+
 
 <div align="center">
 
