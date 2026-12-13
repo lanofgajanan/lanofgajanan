@@ -55,7 +55,7 @@ Yet I have little interest in merely following roads already paved. I would rath
 ### 🌐 [Personal Portfolio](https://lanofgajanan.pp.ua)
 
 <a href="https://lanofgajanan.pp.ua">
-<img src="assets/portfolio-preview.png" alt="A glowing wireframe city — the gateway to my portfolio" width="85%"/>
+<img src="portfolio-preview.png" alt="A glowing wireframe city — the gateway to my portfolio" width="85%"/>
 </a>
 
 *At long last, it is finished — a city of wire and light, wherein each district is a chamber of mine own story.*
