@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF06B5,100:00BFFF&height=180&section=header&text=Greetings,%20I'm%20Gajanan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Game%20Dev%20%7C%20Self-Hoster&descAlignY=58&descSize=18" width="100%"/>
 <!-- Did u came here thing aboout the Cyberpunk Statue Mystry color FF06B5? -->
 
-🔗 **[Portfolio](https://lanofgajanan.pp.ua)**
+🔗 **[Enter the Portfolio](https://lanofgajanan.pp.ua)** · **[Lab Notes](https://blog.lanofgajanan.pp.ua)**
 
 <br/>
 
@@ -51,13 +51,27 @@ Yet I have little interest in merely following roads already paved. I would rath
 ---
 
 <div align="center">
-  
+
 ### 🌐 [Personal Portfolio](https://lanofgajanan.pp.ua)
 
-*My personal portfolio, Forged in threejs.*
+<a href="https://lanofgajanan.pp.ua">
+<img src="assets/portfolio-preview.png" alt="A glowing wireframe city — the gateway to my portfolio" width="85%"/>
+</a>
 
+*At long last, it is finished — a city of wire and light, wherein each district is a chamber of mine own story.*
 
-**Built with:** `ThreeJS` · `JavaScript` · `Web Development`
+Here thou dost not merely scroll a page. Thou flyest o'er a glowing city, and enterest a district to learn who I am and what I have wrought.
+
+It bringeth forth:
+
+🏙️ **An explorable 3D city** as the gateway, kin to my Cyberspace experiment  
+🧭 **Districts to enter**, each one a chapter of my work  
+🖤 **Glowing edges upon the dark**, in the cyberpunk manner  
+⚡ **Built to run smoothly**, that even lesser machines may behold it
+
+**Forged using:** `Next.js` · `React` · `Three.js` · `JavaScript`
+
+🔗 **[Step inside](https://lanofgajanan.pp.ua)**
 
 </div>
 
@@ -164,7 +178,46 @@ Aegis bringeth together:
 
 <div align="center">
 
+### 🦆 [Evil Duck](https://github.com/lanofgajanan/EvilDuck)
 
+*A USB rubber ducky upon the ESP32-S3 — taken from [cifertech](https://github.com/cifertech/EvilDuck)'s forge, and heavily reworked by mine own hand.*
+
+The base bringeth a WiFi control panel, a DuckScript interpreter, and SD storage. To it I have added:
+
+📶 **Bluetooth LE HID** — keyboard and mouse, bridged from the web panel, with live rename and Windows Swift Pair  
+🖱️ **Onscreen keyboard and touchpad** in the browser, with relative and absolute mouse modes  
+⌨️ **8-byte boot keyboard support**  
+⚡ **Tuned for speed** — a faster script parser and HID debouncing
+
+**Built with:** `ESP32-S3` · `C++` · `USB HID` · `BLE`
+
+🔗 **[Peruse the repository](https://github.com/lanofgajanan/EvilDuck)**
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+### 📓 [Lab Notes](https://blog.lanofgajanan.pp.ua)
+
+*A journal of my learning upon the ESP32, and sundry other musings, set down in mine own hand.*
+
+Here I chronicle what I build, what breaketh, and what I learn in the mending.
+
+**Written with:** `Astro` · `Markdown`
+
+🔗 **[Read the notes](https://blog.lanofgajanan.pp.ua)**
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
 
 ## ⚔️ The Instruments I Wield
 
@@ -189,9 +242,17 @@ Aegis bringeth together:
 <a href="https://react.dev/">
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 </a>
+&nbsp;
+<a href="https://nextjs.org/">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+</a>
 
 <br/><br/>
 
+<a href="https://threejs.org/">
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white"/>
+</a>
+&nbsp;
 <a href="https://unity.com/">
 <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=FFFFFF"/>
 </a>
@@ -249,10 +310,6 @@ Aegis bringeth together:
 
 <br/>
 
-<img src="https://github-profile-trophy-orcin-eta.vercel.app/?username=lanofgajanan&theme=radical&no-frame=true&row=1&column=6" />
-
-<br/><br/>
-
 </div>
 
 ---
@@ -275,6 +332,10 @@ Aegis bringeth together:
 
 <a href="https://lanofgajanan.pp.ua">
 <img src="https://img.shields.io/badge/Website-9D4EDD?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="https://blog.lanofgajanan.pp.ua">
+<img src="https://img.shields.io/badge/Blog-9D4EDD?style=for-the-badge&logo=rss&logoColor=white"/>
 </a>
 
 <br/><br/>
