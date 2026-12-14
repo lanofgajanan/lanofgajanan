@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF06B5,100:00BFFF&height=180&section=header&text=Greetings,%20I'm%20Gajanan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Game%20Dev%20%7C%20Self-Hoster&descAlignY=58&descSize=18" width="100%"/>
 <!-- Did u came here thing aboout the Cyberpunk Statue Mystry color FF06B5? -->
 
-🔗 **[Enter the Portfolio](https://lanofgajanan.pp.ua)** · **[Lab Notes](https://blog.lanofgajanan.pp.ua)**
+🔗 **[Enter the Portfolio](https://gajanan.dev)** · **[Lab Notes](https://blog.gajanan.dev)**
 
 <br/>
 
@@ -52,7 +52,7 @@ Yet I have little interest in merely following roads already paved. I would rath
 
 <div align="center">
 
-### 🌐 [Personal Portfolio](https://lanofgajanan.pp.ua)
+### 🌐 [Personal Portfolio](https://gajanan.dev)
 
 <a href="https://lanofgajanan.pp.ua">
 <img src="portfolio-preview.png" alt="A glowing wireframe city — the gateway to my portfolio" width="85%"/>
@@ -71,7 +71,7 @@ It bringeth forth:
 
 **Forged using:** `Next.js` · `React` · `Three.js` · `JavaScript`
 
-🔗 **[Step inside](https://lanofgajanan.pp.ua)**
+🔗 **[Step inside](https://gajanan.dev)**
 
 </div>
 
